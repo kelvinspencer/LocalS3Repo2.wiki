@@ -1,1 +1,1 @@
-<a href="http://www.spencerassn.com">The Spencer Association - spencerassn.com</a> 2016 <a href="https://github.com/UWDDA">github: UWDDA - United Design and Development Association</a>
+<a href="http://www.spencerassn.com">The Spencer Association - spencerassn.com</a> - 2016 In Partnership with <a href="https://github.com/UWDDA">github: UWDDA - United Design and Development Association</a>
